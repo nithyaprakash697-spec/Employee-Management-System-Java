@@ -1,0 +1,32 @@
+==============================
+     EMPLOYEE REPORT
+==============================
+Generated on: 04-12-2026 09:46
+Total employees: 5
+
+SALARY STATISTICS (monthly salary)
+  Total Employees : 5
+  Total Salary    : Rs.425,000.00
+  Average Salary  : Rs.85,000.00
+  Highest Salary  : Rs.105,000.00 (David Brown)
+  Lowest Salary   : Rs.60,000.00 (Emma Stone)
+  Yearly Payroll  : Rs.5,100,000.00 (monthly total x 12)
+
+DEPARTMENT SUMMARY
+  Engineering     2 employee(s), Average: Rs.95,000.00
+  HR              1 employee(s), Average: Rs.80,000.00
+  Marketing       2 employee(s), Average: Rs.77,500.00
+
+EMPLOYEE COUNT BY POSITION
+  HR Executive           1
+  Manager                1
+  Sales Executive        1
+  Senior Developer       1
+  Software Developer     1
+
+YEARS OF SERVICE
+  E001   Alice Johnson      joined 2024-01-15  (2 year(s), 10 month(s))
+  E002   Bob Wilson         joined 2024-01-10  (2 year(s), 10 month(s))
+  E003   Carol Davis        joined 2024-01-05  (2 year(s), 10 month(s))
+  E004   David Brown        joined 2024-01-12  (2 year(s), 10 month(s))
+  E005   Emma Stone         joined 2024-02-01  (2 year(s), 10 month(s))

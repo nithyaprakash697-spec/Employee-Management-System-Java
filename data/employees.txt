@@ -1,0 +1,6 @@
+# id,name,department,position,salary,joinDate
+E001,Alice Johnson,Engineering,Software Developer,85000.0,2024-01-15
+E002,Bob Wilson,Marketing,Manager,95000.0,2024-01-10
+E003,Carol Davis,HR,HR Executive,80000.0,2024-01-05
+E004,David Brown,Engineering,Senior Developer,105000.0,2024-01-12
+E005,Emma Stone,Marketing,Sales Executive,60000.0,2024-02-01
